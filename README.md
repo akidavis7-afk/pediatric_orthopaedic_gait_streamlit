@@ -4,6 +4,8 @@ Synthetic-data workflow for pediatric orthopaedic dry-lab support: gait metrics,
 
 This is not clinical advice and not a reproduction of any hospital workflow. It demonstrates how exported clinical-research tables can be validated, integrated, and reported reproducibly without uploading confidential data.
 
+[Click here to view the Live Interactive Web App Demo]( https://pediatricorthopaedicgaitapp-zccpdrxihouwkv9qw6topp.streamlit.app/)
+
 ## Local Windows CMD test
 
 ```cmd
